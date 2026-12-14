@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; frame-src blob:; base-uri 'none'; form-action 'none'">
+  <title>Project memo | Victor H. Aguiar</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f0e4; color: #2a1d18; font: 1rem/1.5 system-ui, sans-serif; }
+    main { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+             gap: 1rem; padding: 1rem clamp(1rem, 4vw, 3rem); border-bottom: 1px solid #daced0; }
+    h1 { font: 500 1.6rem/1.2 Palatino, Georgia, serif; margin: 0; }
+    p { margin: 2rem clamp(1rem, 4vw, 3rem); }
+    a { background: #1f5678; color: white; padding: .63rem 1.1rem; border-radius: .3rem; text-decoration: none; }
+    a:hover { background: #163e57; }
+    iframe { flex: 1; width: 100%; border: 0; }
+  </style>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Project memo</h1>
+      <a id="download" download="project-memo.pdf" hidden>Download PDF</a>
+    </header>
+    <p role="status" id="status">Use the complete link in the letter to open the project memo.</p>
+    <noscript><p>Please enable JavaScript to open this document.</p></noscript>
+    <iframe id="viewer" title="Project memo PDF" hidden></iframe>
+  </main>
+</body>
+</html>
