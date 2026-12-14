@@ -5,21 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; frame-src blob:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
   <title>Project memo | Victor H. Aguiar</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; background: #f7f0e4; color: #2a1d18; font: 1rem/1.5 system-ui, sans-serif; }
-    main { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
     header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-             gap: 1rem; padding: 1rem clamp(1rem, 4vw, 3rem); border-bottom: 1px solid #daced0; }
-    h1 { font: 500 1.6rem/1.2 Palatino, Georgia, serif; margin: 0; }
+             gap: .5rem; padding: .9rem clamp(.75rem, 4vw, 3rem); border-bottom: 1px solid #2a1d182b; }
+    h1 { font: 500 clamp(1.15rem, 4vw, 1.6rem)/1.2 Palatino, Georgia, serif; margin: 0; }
     p { margin: 2rem clamp(1rem, 4vw, 3rem); }
     a { background: #1f5678; color: white; padding: .63rem 1.1rem; border-radius: .3rem; text-decoration: none; }
     a:hover { background: #163e57; }
-    iframe { flex: 1; width: 100%; border: 0; }
+    #viewer { max-width: 920px; margin: auto; padding: 0 clamp(.4rem, 2vw, 1.4rem); }
+    #viewer img { width: 100%; display: block; margin: 1.4rem 0; box-shadow: 0 2px 9px #2a1d1820; }
+    .transcript { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   </style>
-  <script src="reader.js" defer></script>
+  <script src="reader.js?v=2" defer></script>
 </head>
 <body>
   <main>
@@ -29,7 +30,7 @@
     </header>
     <p role="status" id="status">Use the complete link in the letter to open the project memo.</p>
     <noscript><p>Please enable JavaScript to open this document.</p></noscript>
-    <iframe id="viewer" title="Project memo PDF" hidden></iframe>
+    <article id="viewer" aria-label="Project memo"></article>
   </main>
 </body>
 </html>
