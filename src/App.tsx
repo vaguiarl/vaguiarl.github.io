@@ -1090,12 +1090,18 @@ function App() {
         </section>
       </main>
 
-      <footer>
+      <footer id="site-footer">
         <div className="page-shell footer-grid">
           <a className="wordmark footer-mark" href="#home" aria-label="VA, back to top">
             <span className="monogram" aria-hidden="true"><span>VA</span></span>
           </a>
-          <p>Victor H. Aguiar<br />Economist · Greater Vancouver Area, BC, Canada</p>
+          <div>
+            <p>Victor H. Aguiar<br />Economist · Greater Vancouver Area, BC, Canada</p>
+            <p className="footer-erdos">
+              <strong>Erdős number: 4</strong>
+              <a href="./erdos/">How I computed it</a>
+            </p>
+          </div>
           <p className="footer-note">Built with balance, breathing room,<br />and purposeful movement.</p>
           <a href="#home">Back to top ↑</a>
         </div>

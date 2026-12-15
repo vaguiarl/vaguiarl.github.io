@@ -2738,6 +2738,69 @@ footer {
   font-style: italic;
 }
 
+.footer-grid .footer-erdos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.65rem;
+  margin-top: 0.65rem;
+  font-size: 0.875rem;
+}
+
+.footer-erdos a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.footer-erdos a:focus-visible {
+  outline-color: var(--gold);
+}
+
+.erdos-note {
+  width: min(100% - 2.5rem, 42rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 7vw, 6rem);
+  line-height: 1.65;
+}
+
+.erdos-note h1,
+.erdos-note h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.erdos-note h1 {
+  margin-top: 1.7rem;
+  margin-bottom: 1rem;
+  font-size: clamp(2.65rem, 7vw, 4.5rem);
+  letter-spacing: -0.04em;
+}
+
+.erdos-note h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.6rem;
+}
+
+.erdos-note a {
+  color: var(--clay-text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.erdos-note ol {
+  padding-left: 1.5rem;
+}
+
+.erdos-note li {
+  padding-left: 0.35rem;
+}
+
+.erdos-note li + li {
+  margin-top: 0.65rem;
+}
+
 @media (max-width: 1050px) {
   nav {
     gap: 1rem;
