@@ -8,7 +8,13 @@ export default defineConfig({
     target: "es2022",
     cssMinify: true,
     rolldownOptions: {
-      input: ["index.html", "conscious-life/index.html", "moral-life/index.html", "erdos/index.html"],
+      input: [
+        "index.html",
+        "conscious-life/index.html",
+        "moral-life/index.html",
+        "erdos/index.html",
+        "matheconlib/index.html",
+      ],
     },
   },
 });

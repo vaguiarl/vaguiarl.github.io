@@ -1,0 +1,168 @@
+header {
+  border-bottom: 1px solid var(--line);
+}
+
+header .wordmark-name {
+  display: inline;
+  font-size: 0.9rem;
+}
+
+.library-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+.library-intro img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.library-intro .eyebrow, .nav-shell .text-link, footer .text-link {
+  font-size: 0.875rem;
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+h1 {
+  font-size: clamp(2.65rem, 7.6vw, 7rem);
+  letter-spacing: -0.065em;
+  margin: 0 0 1.3rem;
+}
+
+main p a, .contributions a {
+  color: var(--clay-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+main p a:hover, .contributions a:hover {
+  color: var(--ink);
+}
+
+.contributions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 1.8rem;
+  margin: 0;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.contributions a {
+  font-weight: 650;
+}
+
+.contributions span {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+.library-body {
+  background: var(--white);
+  padding-inline: 1.25rem;
+}
+
+section {
+  max-width: 68rem;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: clamp(1.6rem, 5vw, 5rem);
+  padding-block: clamp(2.8rem, 5vw, 5rem);
+}
+
+section + section {
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  font-size: clamp(2.1rem, 3.6vw, 3.2rem);
+  letter-spacing: -0.05em;
+  color: var(--clay-text);
+  font-style: italic;
+  margin: 0;
+}
+
+h3 {
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 0.8rem;
+}
+
+p + h3 {
+  margin-top: 2rem;
+}
+
+section p {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.68;
+}
+
+section p:last-child {
+  margin-bottom: 0;
+}
+
+.status-note {
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+footer.page-shell {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--ink);
+  background: var(--paper);
+  padding-block: 1.8rem;
+}
+
+@media (max-width: 800px) {
+  .library-intro, section {
+    grid-template-columns: 1fr;
+  }
+
+  .library-intro {
+    max-width: 35rem;
+  }
+
+  h1 {
+    font-size: min(15vw, 5.6rem);
+  }
+
+  .contributions {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .contributions li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 0.75rem;
+  }
+
+  .contributions span {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .contributions li {
+    flex-direction: column;
+  }
+}

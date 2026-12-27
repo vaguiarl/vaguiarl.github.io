@@ -427,7 +427,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-    const mobileQuery = window.matchMedia("(max-width: 800px)");
+    const mobileQuery = window.matchMedia("(max-width: 1150px)");
     const closeAtDesktop = (event: MediaQueryListEvent) => {
       if (!event.matches) setMenuOpen(false);
     };
@@ -437,7 +437,7 @@ function App() {
 
   useEffect(() => {
     if (!menuOpen) return;
-    const mobileQuery = window.matchMedia("(max-width: 800px)");
+    const mobileQuery = window.matchMedia("(max-width: 1150px)");
     if (!mobileQuery.matches) return;
     const closeOnEscape = (event: KeyboardEvent) => {
       if (!mobileQuery.matches) return;
@@ -516,6 +516,7 @@ function App() {
 
           <nav id="primary-navigation" className={menuOpen ? "nav-open" : ""} aria-label="Primary navigation">
             <a className="nav-link" href="#research" onClick={closeMenu}>Research</a>
+            <a className="nav-link" href="/matheconlib/" onClick={closeMenu}>MathEconLib</a>
             <a className="nav-link" href="/conscious-life/" onClick={closeMenu}>Experiments</a>
             <a className="nav-link" href="#blogging" onClick={closeMenu}>Blogging</a>
             <a className="nav-link" href="#seminars" onClick={closeMenu}>Seminars</a>
@@ -582,6 +583,7 @@ function App() {
               </div>
               <p className="section-summary">
                 My work spans decision theory, structural econometrics, AI, and product science. I build systems that learn what drives people&apos;s choices.
+                <a className="research-lean-link" href="/matheconlib/">My MathEconLib contributions</a>
               </p>
             </div>
 
