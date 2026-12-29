@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+# Agent guide: https://vaguiarl.github.io/llms.txt
+# Public profile: https://vaguiarl.github.io/profile.json
 Sitemap: https://vaguiarl.github.io/sitemap.xml
